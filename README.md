@@ -77,7 +77,10 @@ Out of 864 quality-filtered TCGA-BRCA samples, SULT1A1 expression showed statist
 This repository includes two generated figures:
 
 - `sult1a1_immune_correlations.png` — Ranked bar chart of Spearman ρ for all 22 immune cell types, colored by FDR significance.
+- <img width="790" height="989" alt="sult1a1_immune_correlations" src="https://github.com/user-attachments/assets/94a1d0b0-35b8-482e-8234-21b243faec95" />
+
 - `sult1a1_mastcells_scatter.png` — Scatter plot with regression line for SULT1A1 expression vs. resting mast cell fraction (the top hit).
+<img width="536" height="491" alt="sult1a1_mastcells_scatter" src="https://github.com/user-attachments/assets/59d8e672-dfc1-4bfb-8829-3da08f277774" />
 
 ---
 
