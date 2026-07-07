@@ -1,0 +1,14 @@
+# Data files (too large / not redistributed per TCGA data conventions)
+*.tsv
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
